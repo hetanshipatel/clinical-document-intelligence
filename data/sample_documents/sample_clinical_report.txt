@@ -1,0 +1,27 @@
+
+CLINICAL CONSULTATION REPORT
+
+Patient Name: John Smith
+Patient ID: SYN-1001
+Date of Birth: 12/04/1975
+Gender: Male
+
+Consultation Date: 18/11/2026
+
+Healthcare Provider: Dr James Wilson
+Department: General Medicine
+
+Clinical Diagnosis:
+Type 2 Diabetes Mellitus
+
+Medication:
+Metformin 500 mg
+Dosage: Twice daily
+
+Clinical Notes:
+The patient attended a routine consultation for diabetes
+management. Blood glucose levels were reviewed.
+The patient was advised to continue medication and maintain
+regular follow-up appointments.
+
+Follow-up Date: 18/12/2026
